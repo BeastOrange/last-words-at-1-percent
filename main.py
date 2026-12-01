@@ -1,3 +1,10 @@
+"""Write a phone's 1%-battery last words to /output/entry.txt and stdout.
+
+Because the grading harness mounts this repository read-only at /bot, the output
+is staged in a temporary file under /tmp before copying to /output/entry.txt
+(with a direct-write fallback if staging or copying fails).
+"""
+
 import os
 import shutil
 import tempfile
